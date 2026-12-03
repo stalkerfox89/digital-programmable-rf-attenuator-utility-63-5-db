@@ -10,6 +10,10 @@ Windows utility for reading and setting attenuation on the 2025 CNC programmable
 
 ![CNC programmable RF attenuator module, 9 kHz–8 GHz](attenuator-module.png)
 
+## Application interface
+
+![CNC Attenuator utility interface](attenuator-interface.png)
+
 ## Setup
 
 ```powershell
