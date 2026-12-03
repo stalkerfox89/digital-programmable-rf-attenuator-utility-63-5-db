@@ -1,6 +1,14 @@
 # Digital Programmable RF Attenuator Utility -63.5 dB
 
-Windows utility for reading and setting attenuation on the CNC attenuator module.
+Windows utility for reading and setting attenuation on the 2025 CNC programmable RF attenuator module.
+
+## Module specifications
+
+- Frequency range: 9 kHz–8 GHz
+- Attenuation range: 0 to -63.5 dB
+- Minimum attenuation step: 0.25 dB
+
+![CNC programmable RF attenuator module, 9 kHz–8 GHz](attenuator-module.png)
 
 ## Setup
 
